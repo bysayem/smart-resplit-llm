@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+gymnasium
+stable-baselines3
+sb3-contrib
